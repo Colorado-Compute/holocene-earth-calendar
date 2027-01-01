@@ -31,8 +31,9 @@ function el(tag, className, text) {
 }
 
 function formatDayLen(hours) {
-  const h = Math.floor(hours);
-  const m = Math.round((hours - h) * 60);
+  const totalMin = Math.round(hours * 60);
+  const h = Math.floor(totalMin / 60);
+  const m = totalMin % 60;
   return `${h}h ${String(m).padStart(2, "0")}m`;
 }
 

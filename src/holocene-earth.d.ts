@@ -116,5 +116,6 @@ export function fromHoloceneEarth(
 ): string;
 export function formatDualDate(isoDate: string, primary?: CalendarSystem): string;
 export function localIsoNow(now?: Date): string;
+export function isPeakKingTide(tide: number, prevTide: number, nextTide: number): boolean;
 export function computePhysicalDay(iso: string, loc?: MatrixLocation): PhysicalDayData;
 export function computeMatrixData(mode?: CalendarSystem, loc?: MatrixLocation): MatrixDataset;

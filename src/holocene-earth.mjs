@@ -128,7 +128,9 @@ function parseUtcDate(isoDate) {
   const y = Number(m[1]);
   const mo = Number(m[2]) - 1;
   const d = Number(m[3]);
-  const dt = new Date(Date.UTC(y, mo, d));
+  const dt = new Date(0);
+  dt.setUTCFullYear(y, mo, d);
+  dt.setUTCHours(0, 0, 0, 0);
   if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo || dt.getUTCDate() !== d) {
     throw new Error(`Calendar date out of range: ${isoDate}`);
   }
@@ -320,8 +322,8 @@ function resolveMonthIndex(monthIndexOrName) {
 
 /** Converts a Holocene Earth Calendar v2 date back to its exact Gregorian YYYY-MM-DD ISO date. */
 export function fromHoloceneEarth(holoceneYear, monthIndexOrName, dayInMonth) {
-  if (!Number.isInteger(holoceneYear) || holoceneYear < 9701 || holoceneYear > 19699) {
-    throw new Error(`Holocene year out of supported range (9701 to 19699): ${String(holoceneYear)}`);
+  if (!Number.isInteger(holoceneYear) || holoceneYear < 9800 || holoceneYear > 19698) {
+    throw new Error(`Holocene year out of supported range (9800 to 19698): ${String(holoceneYear)}`);
   }
   const mIdx = resolveMonthIndex(monthIndexOrName);
   const yearLength = holoceneYearLength(holoceneYear);
@@ -361,6 +363,9 @@ let cachedPhaseGlyphs = null;
 let cachedBrightEve = null;
 
 function ensureLunarCacheFor(startMs, endMs) {
+  if (!Number.isFinite(startMs) || !Number.isFinite(endMs) || startMs > endMs) {
+    throw new Error(`Invalid lunar cache range: ${String(startMs)} to ${String(endMs)}`);
+  }
   const approxMin = Math.floor(((startMs / DAY_MS + 2440587.5) - 2451550.09766) / 29.530588861) - 3;
   const approxMax = Math.ceil(((endMs / DAY_MS + 2440587.5) - 2451550.09766) / 29.530588861) + 3;
   if (cachedPhaseNodes && approxMin >= cachedKMin && approxMax <= cachedKMax) {
@@ -391,11 +396,20 @@ function ensureLunarCacheFor(startMs, endMs) {
   cachedBrightEve = bright;
 }
 
+/** Returns true if a tidal ratio is a local Perigean King Tide peak (>= 1.56x Moon). */
+export function isPeakKingTide(tide, prevTide, nextTide) {
+  return tide >= 1.56 && tide >= prevTide && tide >= nextTide;
+}
+
 /** Computes raw physical layers for a single UTC civil date and reference location. */
 export function computePhysicalDay(iso, loc = "boulder") {
   const isNull = loc === "null";
+  if (!isNull && loc !== "boulder") {
+    throw new Error(`Invalid reference location: ${String(loc)}`);
+  }
+  const dtUtc = parseUtcDate(iso);
   const latRad = (isNull ? 0.0 : 40.0) * DEG;
-  const utcMs = Date.parse(`${iso}T12:00:00Z`);
+  const utcMs = dtUtc.getTime() + 12 * 3_600_000;
   ensureLunarCacheFor(utcMs - 40 * DAY_MS, utcMs + 40 * DAY_MS);
 
   const dt = (utcMs - MATRIX_PERI_SOL_MS) / DAY_MS;
@@ -471,7 +485,7 @@ export function computeMatrixData(mode = "holocene", loc = "boulder") {
     const cur = computePhysicalDay(iso, loc);
     const prev = computePhysicalDay(isoFromIdx(startIdx + i - 1), loc);
     const next = computePhysicalDay(isoFromIdx(startIdx + i + 1), loc);
-    const isPeakKing = cur.tide >= 1.56 && cur.tide >= prev.tide && cur.tide >= next.tide;
+    const isPeakKing = isPeakKingTide(cur.tide, prev.tide, next.tide);
     const hec = toHoloceneEarth(iso);
     let milestone = BASE_MILESTONES.get(iso) ?? "";
     if (!milestone && isPeakKing) milestone = `Peak King Tide ${cur.tide.toFixed(2)}x`;

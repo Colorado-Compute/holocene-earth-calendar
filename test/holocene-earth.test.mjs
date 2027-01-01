@@ -7,10 +7,12 @@ import {
   DAY_MS,
   HEC_MONTHS,
   computeMatrixData,
+  computePhysicalDay,
   formatDualDate,
   fromHoloceneEarth,
   holoceneYearLength,
   isHoloceneLeapYear,
+  isPeakKingTide,
   isoFromUtcMs,
   toHoloceneEarth,
 } from "../src/holocene-earth.mjs";
@@ -92,9 +94,34 @@ test("10-year bidirectional round-trip and strict invalid rejection", () => {
   assert.throws(() => fromHoloceneEarth(11726, "Dodena", 31));
   assert.throws(() => fromHoloceneEarth(11726, 13, 1));
   assert.throws(() => fromHoloceneEarth(11726, "January", 1));
+  assert.throws(() => fromHoloceneEarth(9799, 1, 1));
+  assert.throws(() => fromHoloceneEarth(19699, 1, 1));
   assert.throws(() => fromHoloceneEarth(9000, 1, 1));
   assert.throws(() => toHoloceneEarth("2026-02-30"));
   assert.throws(() => toHoloceneEarth("not-a-date"));
+});
+
+test("Supported range boundaries (9800 and 19698) produce valid 4-digit ISO round-trips", () => {
+  for (const [y, m, d] of [[9800, 1, 1], [9800, 12, 30], [19698, 1, 1], [19698, 12, 30]]) {
+    const iso = fromHoloceneEarth(y, m, d);
+    assert.match(iso, /^\d{4}-\d{2}-\d{2}$/, `Expected 4-digit ISO for ${y}-${m}-${d}, got ${iso}`);
+    const back = toHoloceneEarth(iso);
+    assert.equal(back.holoceneYear, y);
+    assert.equal(back.monthIndex, m);
+    assert.equal(back.dayInMonth, d);
+  }
+});
+
+test("Invalid computePhysicalDay input does not poison lunar cache", () => {
+  const before = computePhysicalDay("2026-03-20", "boulder");
+  assert.throws(() => computePhysicalDay("not-a-date", "boulder"));
+  assert.throws(() => computePhysicalDay("2026-03-20", "mars"));
+  const after = computePhysicalDay("2026-03-20", "boulder");
+  assert.equal(after.tide, before.tide);
+  assert.equal(after.glyph, before.glyph);
+  assert.equal(after.brightEve, before.brightEve);
+  assert.equal(isPeakKingTide(1.58, 1.55, 1.54), true);
+  assert.equal(isPeakKingTide(1.55, 1.50, 1.50), false);
 });
 
 test("formatDualDate respects primary mode", () => {

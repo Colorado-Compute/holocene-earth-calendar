@@ -5,6 +5,7 @@ import {
   BASE_MILESTONES,
   DAY_MS,
   computePhysicalDay,
+  isPeakKingTide,
   isoFromUtcMs,
   toHoloceneEarth,
 } from "../src/holocene-earth.mjs";
@@ -41,21 +42,22 @@ function foldLine(line) {
   const bytes = Buffer.from(line, "utf8");
   if (bytes.length <= 75) return line;
   const parts = [];
-  let cursor = 0;
+  let chunk = "";
+  let chunkBytes = 0;
   let maxBytes = 75;
-  while (cursor < line.length) {
-    let chunk = "";
-    let chunkBytes = 0;
-    while (cursor < line.length) {
-      const ch = line[cursor];
-      const len = Buffer.byteLength(ch, "utf8");
-      if (chunkBytes + len > maxBytes) break;
-      chunk += ch;
-      chunkBytes += len;
-      cursor++;
+  for (const ch of line) {
+    const len = Buffer.byteLength(ch, "utf8");
+    if (chunkBytes + len > maxBytes) {
+      parts.push(parts.length === 0 ? chunk : ` ${chunk}`);
+      chunk = "";
+      chunkBytes = 0;
+      maxBytes = 74;
     }
+    chunk += ch;
+    chunkBytes += len;
+  }
+  if (chunk.length > 0) {
     parts.push(parts.length === 0 ? chunk : ` ${chunk}`);
-    maxBytes = 74;
   }
   return parts.join("\r\n");
 }
@@ -104,7 +106,7 @@ function generate() {
     const phys = computePhysicalDay(iso, "boulder");
     const prev = computePhysicalDay(isoFromUtcMs(startMs + (i - 1) * DAY_MS), "boulder");
     const next = computePhysicalDay(isoFromUtcMs(startMs + (i + 1) * DAY_MS), "boulder");
-    const isPeakKing = phys.tide >= 1.56 && phys.tide >= prev.tide && phys.tide >= next.tide;
+    const isPeakKing = isPeakKingTide(phys.tide, prev.tide, next.tide);
 
     const lunarPart = hec.lunarOffsetDays === 0 ? `${hec.lunarGlyph} ${hec.lunarDayLabel}` : hec.lunarDayLabel;
     dateEvents.push({

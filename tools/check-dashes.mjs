@@ -3,7 +3,7 @@ import { extname, join, relative } from "node:path";
 
 const ROOT = process.cwd();
 const IGNORE_DIRS = new Set([".git", "node_modules", "LICENSES"]);
-const CHECK_EXTS = new Set([".md", ".mjs", ".js", ".ts", ".html", ".css", ".yml", ".yaml", ".json", ".toml", ".txt"]);
+const CHECK_EXTS = new Set([".md", ".mjs", ".js", ".ts", ".html", ".css", ".yml", ".yaml", ".json", ".toml", ".txt", ".ics"]);
 const IGNORE_FILES = new Set(["LICENSE"]);
 
 const EM_DASH = "\u2014";
