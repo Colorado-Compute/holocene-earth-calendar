@@ -10,4 +10,5 @@
 
 - [Live Site](https://colorado-compute.github.io/holocene-earth-calendar/)
 - [GitHub Repo](https://github.com/Colorado-Compute/holocene-earth-calendar)
-- [Project Board](https://github.com/orgs/Colorado-Compute/projects)
+- [Project Board #10](https://github.com/orgs/Colorado-Compute/projects/10)
+- [Discussions](https://github.com/Colorado-Compute/holocene-earth-calendar/discussions)
