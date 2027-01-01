@@ -1,0 +1,59 @@
+name: wiki
+
+# Mirrors docs/wiki/ to the GitHub Wiki on each push to main that touches docs/wiki/** or this workflow.
+on:
+  push:
+    branches: [main]
+    paths: ["docs/wiki/**", ".github/workflows/wiki.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wiki
+  cancel-in-progress: false
+
+jobs:
+  wiki:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+
+      - name: Mirror docs/wiki/ into the wiki
+        env:
+          WIKI_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          src="$GITHUB_WORKSPACE/docs/wiki"
+          if [ ! -f "$src/Home.md" ]; then
+            echo "::error::docs/wiki/Home.md is missing; refusing to publish"
+            exit 1
+          fi
+          dest="$RUNNER_TEMP/wiki"
+          # shellcheck disable=SC2016
+          helper='!f() { if [ "$1" = get ]; then printf "username=x-access-token\npassword=%s\n" "$WIKI_TOKEN"; fi; }; f'
+          if ! git -c credential.helper="$helper" clone --quiet "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.wiki.git" "$dest"; then
+            echo "::error::could not clone the wiki; confirm Wiki is enabled and initialized"
+            exit 1
+          fi
+          cd "$dest"
+          git config credential.helper "$helper"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r --quiet --ignore-unmatch -- .
+          cp -R "$src/." .
+          git add -A
+          if git diff --cached --quiet; then
+            echo "The wiki already matches docs/wiki/ at $GITHUB_SHA." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git diff --cached --stat
+          git commit --quiet -m "Publish docs/wiki/ from $GITHUB_REPOSITORY@$GITHUB_SHA"
+          git push --quiet origin HEAD
+          echo "Published docs/wiki/ at $GITHUB_SHA to the wiki." | tee -a "$GITHUB_STEP_SUMMARY"
