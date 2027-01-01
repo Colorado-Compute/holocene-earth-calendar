@@ -1,0 +1,1356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Colorado Compute//Holocene Earth Calendar v2//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holocene Earth Physical Forces
+X-WR-CALDESC:Verified NASA GSFC eclipses\, USNO apsides\, Meeus Ch. 49 exac
+ t lunar quarter days\, cardinal equinoxes/solstices\, and Peak King Tides 
+ (2026-03-20 to 2028-03-19).
+X-WR-TIMEZONE:UTC
+BEGIN:VEVENT
+UID:hec-force-2026-03-20@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Northward Equinox (0 deg) · Peak Geo
+DESCRIPTION:Holocene Earth: Seed 1\, Monena 1\, 11726. Roman Empire: Mar 20
+ \, 2026. Solar longitude 359.89 deg (0.9959 AU). Tidal ratio 1.52x. Geo co
+ upling index 100%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-03-25@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Monena 6\, 11726. Roman Empire: Mar 25\
+ , 2026. Solar longitude 4.85 deg (0.9973 AU). Tidal ratio 0.70x. Geo coupl
+ ing index 91%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-04-02@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Monena 14\, 11726. Roman Empire: Apr 2\,
+  2026. Solar longitude 12.76 deg (0.9996 AU). Tidal ratio 1.36x. Geo coupl
+ ing index 72%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-04-10@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Monena 22\, 11726. Roman Empire: Apr 10\
+ , 2026. Solar longitude 20.63 deg (1.0018 AU). Tidal ratio 0.45x. Geo coup
+ ling index 84%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-04-17@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:○ New Moon · Peak King Tide 1.59x
+DESCRIPTION:Holocene Earth: New\, Monena 29\, 11726. Roman Empire: Apr 17\,
+  2026. Solar longitude 27.49 deg (1.0038 AU). Tidal ratio 1.59x. Geo coupl
+ ing index 88%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-04-24@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Dimena 6\, 11726. Roman Empire: Apr 24\
+ , 2026. Solar longitude 34.32 deg (1.0057 AU). Tidal ratio 0.66x. Geo coup
+ ling index 66%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-05-01@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Dimena 13\, 11726. Roman Empire: May 1\,
+  2026. Solar longitude 41.13 deg (1.0076 AU). Tidal ratio 1.32x. Geo coupl
+ ing index 52%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-05-09@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Dimena 21\, 11726. Roman Empire: May 9\,
+  2026. Solar longitude 48.88 deg (1.0095 AU). Tidal ratio 0.51x. Geo coupl
+ ing index 64%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-05-16@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:○ New Moon · Peak King Tide 1.61x
+DESCRIPTION:Holocene Earth: New\, Dimena 28\, 11726. Roman Empire: May 16\,
+  2026. Solar longitude 55.64 deg (1.0111 AU). Tidal ratio 1.61x. Geo coupl
+ ing index 60%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-05-23@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Trimena 4\, 11726. Roman Empire: May 23
+ \, 2026. Solar longitude 62.37 deg (1.0125 AU). Tidal ratio 0.61x. Geo cou
+ pling index 36%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-05-31@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Trimena 12\, 11726. Roman Empire: May 31
+ \, 2026. Solar longitude 70.05 deg (1.0139 AU). Tidal ratio 1.29x. Geo cou
+ pling index 32%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-06-08@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Trimena 20\, 11726. Roman Empire: Jun 8\
+ , 2026. Solar longitude 77.71 deg (1.015 AU). Tidal ratio 0.60x. Geo coupl
+ ing index 47%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-06-15@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:○ New Moon · Peak King Tide 1.60x
+DESCRIPTION:Holocene Earth: New\, Trimena 27\, 11726. Roman Empire: Jun 15\
+ , 2026. Solar longitude 84.4 deg (1.0158 AU). Tidal ratio 1.60x. Geo coupl
+ ing index 36%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-06-21@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:◐ First Moon · North Solstice (90 deg)
+DESCRIPTION:Holocene Earth: First\, Tetrena 2\, 11726. Roman Empire: Jun 21
+ \, 2026. Solar longitude 90.13 deg (1.0163 AU). Tidal ratio 0.57x. Geo cou
+ pling index 21%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-06-29@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Tetrena 10\, 11726. Roman Empire: Jun 29
+ \, 2026. Solar longitude 97.76 deg (1.0166 AU). Tidal ratio 1.28x. Geo cou
+ pling index 31%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-07-06@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:Solar Aphelion (1.0167 AU\, 17:30 UTC)
+DESCRIPTION:Holocene Earth: Wane 7\, Tetrena 17\, 11726. Roman Empire: Jul 
+ 6\, 2026. Solar longitude 104.44 deg (1.0167 AU). Tidal ratio 0.71x. Geo c
+ oupling index 48%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-07-07@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Tetrena 18\, 11726. Roman Empire: Jul 7\
+ , 2026. Solar longitude 105.39 deg (1.0167 AU). Tidal ratio 0.65x. Geo cou
+ pling index 49%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-07-14@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:○ New Moon · Peak King Tide 1.58x
+DESCRIPTION:Holocene Earth: New\, Tetrena 25\, 11726. Roman Empire: Jul 14\
+ , 2026. Solar longitude 112.06 deg (1.0165 AU). Tidal ratio 1.58x. Geo cou
+ pling index 39%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-07-21@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Tetrena 32\, 11726. Roman Empire: Jul 2
+ 1\, 2026. Solar longitude 118.74 deg (1.0161 AU). Tidal ratio 0.47x. Geo c
+ oupling index 33%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-07-29@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Pentena 8\, 11726. Roman Empire: Jul 29\
+ , 2026. Solar longitude 126.38 deg (1.0153 AU). Tidal ratio 1.33x. Geo cou
+ pling index 57%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-08-06@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Pentena 16\, 11726. Roman Empire: Aug 6\
+ , 2026. Solar longitude 134.04 deg (1.0143 AU). Tidal ratio 0.73x. Geo cou
+ pling index 68%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-08-12@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:○ New Moon · Total Solar Eclipse
+DESCRIPTION:Holocene Earth: New\, Pentena 22\, 11726. Roman Empire: Aug 12\
+ , 2026. Solar longitude 139.79 deg (1.0133 AU). Tidal ratio 1.55x. Geo cou
+ pling index 58%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-08-20@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Pentena 30\, 11726. Roman Empire: Aug 2
+ 0\, 2026. Solar longitude 147.48 deg (1.0119 AU). Tidal ratio 0.42x. Geo c
+ oupling index 63%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-08-28@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:● Full Moon · Partial Lunar Eclipse (93%\, mag 0.9319)
+DESCRIPTION:Holocene Earth: Full\, Hexena 7\, 11726. Roman Empire: Aug 28\,
+  2026. Solar longitude 155.19 deg (1.0101 AU). Tidal ratio 1.42x. Geo coup
+ ling index 89%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-09-04@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Hexena 14\, 11726. Roman Empire: Sep 4\,
+  2026. Solar longitude 161.96 deg (1.0085 AU). Tidal ratio 0.73x. Geo coup
+ ling index 88%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-09-11@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Hexena 21\, 11726. Roman Empire: Sep 11\,
+  2026. Solar longitude 168.76 deg (1.0067 AU). Tidal ratio 1.47x. Geo coup
+ ling index 74%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-09-18@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Hexena 28\, 11726. Roman Empire: Sep 18
+ \, 2026. Solar longitude 175.58 deg (1.0048 AU). Tidal ratio 0.40x. Geo co
+ upling index 83%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-09-23@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Southward Equinox (180 deg) · Peak Geo
+DESCRIPTION:Holocene Earth: Glow 5\, Heptena 2\, 11726. Roman Empire: Sep 2
+ 3\, 2026. Solar longitude 180.46 deg (1.0035 AU). Tidal ratio 1.14x. Geo c
+ oupling index 96%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-09-26@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Heptena 5\, 11726. Roman Empire: Sep 26\
+ , 2026. Solar longitude 183.4 deg (1.0026 AU). Tidal ratio 1.48x. Geo coup
+ ling index 100%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-10-03@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Heptena 12\, 11726. Roman Empire: Oct 3\
+ , 2026. Solar longitude 190.28 deg (1.0006 AU). Tidal ratio 0.71x. Geo cou
+ pling index 86%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-10-10@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Heptena 19\, 11726. Roman Empire: Oct 10\
+ , 2026. Solar longitude 197.18 deg (0.9986 AU). Tidal ratio 1.43x. Geo cou
+ pling index 70%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-10-18@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Heptena 27\, 11726. Roman Empire: Oct 1
+ 8\, 2026. Solar longitude 205.11 deg (0.9963 AU). Tidal ratio 0.40x. Geo c
+ oupling index 81%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-10-26@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:● Full Moon · Peak King Tide 1.58x
+DESCRIPTION:Holocene Earth: Full\, Octena 5\, 11726. Roman Empire: Oct 26\,
+  2026. Solar longitude 213.07 deg (0.9941 AU). Tidal ratio 1.58x. Geo coup
+ ling index 82%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-11-01@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Octena 11\, 11726. Roman Empire: Nov 1\,
+  2026. Solar longitude 219.06 deg (0.9925 AU). Tidal ratio 0.69x. Geo coup
+ ling index 61%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-11-09@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Octena 19\, 11726. Roman Empire: Nov 9\, 
+ 2026. Solar longitude 227.08 deg (0.9905 AU). Tidal ratio 1.36x. Geo coupl
+ ing index 48%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-11-17@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Octena 27\, 11726. Roman Empire: Nov 17
+ \, 2026. Solar longitude 235.13 deg (0.9887 AU). Tidal ratio 0.44x. Geo co
+ upling index 60%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-11-24@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:● Full Moon · Peak King Tide 1.63x
+DESCRIPTION:Holocene Earth: Full\, Ennena 4\, 11726. Roman Empire: Nov 24\,
+  2026. Solar longitude 242.2 deg (0.9873 AU). Tidal ratio 1.63x. Geo coupl
+ ing index 52%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-12-01@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Ennena 11\, 11726. Roman Empire: Dec 1\,
+  2026. Solar longitude 249.28 deg (0.9861 AU). Tidal ratio 0.61x. Geo coup
+ ling index 29%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-12-09@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Ennena 19\, 11726. Roman Empire: Dec 9\, 
+ 2026. Solar longitude 257.4 deg (0.9849 AU). Tidal ratio 1.33x. Geo coupli
+ ng index 31%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-12-17@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Ennena 27\, 11726. Roman Empire: Dec 17
+ \, 2026. Solar longitude 265.53 deg (0.9841 AU). Tidal ratio 0.53x. Geo co
+ upling index 45%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-12-21@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:South Solstice (270 deg) · Sgr A* Axis
+DESCRIPTION:Holocene Earth: Glow 4\, Decena 1\, 11726. Roman Empire: Dec 21
+ \, 2026. Solar longitude 269.61 deg (0.9838 AU). Tidal ratio 1.39x. Geo co
+ upling index 41%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-12-24@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:● Full Moon · Peak King Tide 1.65x
+DESCRIPTION:Holocene Earth: Full\, Decena 4\, 11726. Roman Empire: Dec 24\,
+  2026. Solar longitude 272.66 deg (0.9836 AU). Tidal ratio 1.65x. Geo coup
+ ling index 33%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2026-12-30@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Decena 10\, 11726. Roman Empire: Dec 30\
+ , 2026. Solar longitude 278.77 deg (0.9833 AU). Tidal ratio 0.55x. Geo cou
+ pling index 22%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-01-03@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Solar Perihelion (0.9833 AU\, 02:33 UTC)
+DESCRIPTION:Holocene Earth: Still 4\, Decena 14\, 11726. Roman Empire: Jan 
+ 3\, 2027. Solar longitude 282.85 deg (0.9833 AU). Tidal ratio 0.96x. Geo c
+ oupling index 26%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-01-07@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Decena 18\, 11726. Roman Empire: Jan 7\, 
+ 2027. Solar longitude 286.93 deg (0.9833 AU). Tidal ratio 1.33x. Geo coupl
+ ing index 38%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-01-15@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Decena 26\, 11726. Roman Empire: Jan 15
+ \, 2027. Solar longitude 295.08 deg (0.9836 AU). Tidal ratio 0.58x. Geo co
+ upling index 54%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-01-22@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:● Full Moon · Peak King Tide 1.64x
+DESCRIPTION:Holocene Earth: Full\, Hendena 4\, 11726. Roman Empire: Jan 22\
+ , 2027. Solar longitude 302.21 deg (0.9842 AU). Tidal ratio 1.64x. Geo cou
+ pling index 43%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-01-29@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Hendena 11\, 11726. Roman Empire: Jan 29
+ \, 2027. Solar longitude 309.32 deg (0.9849 AU). Tidal ratio 0.46x. Geo co
+ upling index 43%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-02-06@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:○ New Moon · Annular Solar Eclipse (93%\, mag 0.92811)
+DESCRIPTION:Holocene Earth: New\, Hendena 19\, 11726. Roman Empire: Feb 6\,
+  2027. Solar longitude 317.44 deg (0.9861 AU). Tidal ratio 1.35x. Geo coup
+ ling index 70%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-02-14@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Hendena 27\, 11726. Roman Empire: Feb 1
+ 4\, 2027. Solar longitude 325.54 deg (0.9875 AU). Tidal ratio 0.66x. Geo c
+ oupling index 77%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-02-20@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:● Full Moon · Penumbral Lunar Eclipse · Peak King Tide 1.60x
+DESCRIPTION:Holocene Earth: Full\, Dodena 3\, 11726. Roman Empire: Feb 20\,
+  2027. Solar longitude 331.59 deg (0.9887 AU). Tidal ratio 1.60x. Geo coup
+ ling index 66%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-02-28@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Dodena 11\, 11726. Roman Empire: Feb 28\
+ , 2027. Solar longitude 339.64 deg (0.9905 AU). Tidal ratio 0.40x. Geo cou
+ pling index 75%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-03-08@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Dodena 19\, 11726. Roman Empire: Mar 8\, 
+ 2027. Solar longitude 347.66 deg (0.9925 AU). Tidal ratio 1.41x. Geo coupl
+ ing index 97%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-03-15@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Dodena 26\, 11726. Roman Empire: Mar 15
+ \, 2027. Solar longitude 354.65 deg (0.9944 AU). Tidal ratio 0.70x. Geo co
+ upling index 90%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-03-20@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Northward Equinox (0 deg) · Peak Geo
+DESCRIPTION:Holocene Earth: Glow 5\, Monena 1\, 11727. Roman Empire: Mar 20
+ \, 2027. Solar longitude 359.63 deg (0.9958 AU). Tidal ratio 1.45x. Geo co
+ upling index 77%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-03-22@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Monena 3\, 11727. Roman Empire: Mar 22\,
+  2027. Solar longitude 1.61 deg (0.9963 AU). Tidal ratio 1.52x. Geo coupli
+ ng index 75%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-03-30@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Monena 11\, 11727. Roman Empire: Mar 30\
+ , 2027. Solar longitude 9.54 deg (0.9986 AU). Tidal ratio 0.40x. Geo coupl
+ ing index 87%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-04-06@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Monena 18\, 11727. Roman Empire: Apr 6\, 
+ 2027. Solar longitude 16.44 deg (1.0006 AU). Tidal ratio 1.45x. Geo coupli
+ ng index 95%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-04-13@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Monena 25\, 11727. Roman Empire: Apr 13
+ \, 2027. Solar longitude 23.32 deg (1.0026 AU). Tidal ratio 0.73x. Geo cou
+ pling index 77%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-04-20@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Dimena 1\, 11727. Roman Empire: Apr 20\,
+  2027. Solar longitude 30.17 deg (1.0046 AU). Tidal ratio 1.45x. Geo coupl
+ ing index 61%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-04-28@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Dimena 9\, 11727. Roman Empire: Apr 28\,
+  2027. Solar longitude 37.96 deg (1.0067 AU). Tidal ratio 0.41x. Geo coupl
+ ing index 73%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-05-06@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Dimena 17\, 11727. Roman Empire: May 6\, 
+ 2027. Solar longitude 45.72 deg (1.0087 AU). Tidal ratio 1.53x. Geo coupli
+ ng index 68%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-05-13@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Dimena 24\, 11727. Roman Empire: May 13
+ \, 2027. Solar longitude 52.49 deg (1.0104 AU). Tidal ratio 0.71x. Geo cou
+ pling index 44%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-05-20@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Dimena 31\, 11727. Roman Empire: May 20\
+ , 2027. Solar longitude 59.24 deg (1.0119 AU). Tidal ratio 1.36x. Geo coup
+ ling index 39%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-05-28@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Trimena 8\, 11727. Roman Empire: May 28\
+ , 2027. Solar longitude 66.93 deg (1.0133 AU). Tidal ratio 0.45x. Geo coup
+ ling index 52%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-06-04@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Trimena 15\, 11727. Roman Empire: Jun 4\,
+  2027. Solar longitude 73.64 deg (1.0144 AU). Tidal ratio 1.57x. Geo coupl
+ ing index 42%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-06-05@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Peak King Tide 1.58x
+DESCRIPTION:Holocene Earth: Seed 1\, Trimena 16\, 11727. Roman Empire: Jun 
+ 5\, 2027. Solar longitude 74.59 deg (1.0146 AU). Tidal ratio 1.58x. Geo co
+ upling index 38%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-06-11@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Trimena 22\, 11727. Roman Empire: Jun 1
+ 1\, 2027. Solar longitude 80.33 deg (1.0153 AU). Tidal ratio 0.67x. Geo co
+ upling index 22%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-06-19@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Trimena 30\, 11727. Roman Empire: Jun 19
+ \, 2027. Solar longitude 87.98 deg (1.0161 AU). Tidal ratio 1.29x. Geo cou
+ pling index 32%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-06-21@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:North Solstice (90 deg)
+DESCRIPTION:Holocene Earth: Wane 2\, Tetrena 1\, 11727. Roman Empire: Jun 2
+ 1\, 2027. Solar longitude 89.88 deg (1.0162 AU). Tidal ratio 1.16x. Geo co
+ upling index 37%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-06-27@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Tetrena 7\, 11727. Roman Empire: Jun 27\
+ , 2027. Solar longitude 95.61 deg (1.0166 AU). Tidal ratio 0.54x. Geo coup
+ ling index 45%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-07-04@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:○ New Moon · Peak King Tide 1.60x
+DESCRIPTION:Holocene Earth: New\, Tetrena 14\, 11727. Roman Empire: Jul 4\,
+  2027. Solar longitude 102.28 deg (1.0167 AU). Tidal ratio 1.60x. Geo coup
+ ling index 32%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-07-05@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Solar Aphelion (1.0167 AU\, 05:06 UTC)
+DESCRIPTION:Holocene Earth: Seed 1\, Tetrena 15\, 11727. Roman Empire: Jul 
+ 5\, 2027. Solar longitude 103.24 deg (1.0167 AU). Tidal ratio 1.55x. Geo c
+ oupling index 30%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-07-10@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Tetrena 20\, 11727. Roman Empire: Jul 1
+ 0\, 2027. Solar longitude 108 deg (1.0167 AU). Tidal ratio 0.63x. Geo coup
+ ling index 25%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-07-18@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:● Full Moon · Penumbral Lunar Eclipse (Graze)
+DESCRIPTION:Holocene Earth: Full\, Tetrena 28\, 11727. Roman Empire: Jul 18
+ \, 2027. Solar longitude 115.63 deg (1.0163 AU). Tidal ratio 1.28x. Geo co
+ upling index 47%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-07-26@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Pentena 4\, 11727. Roman Empire: Jul 26\
+ , 2027. Solar longitude 123.27 deg (1.0157 AU). Tidal ratio 0.59x. Geo cou
+ pling index 59%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-08-02@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:○ New Moon · Total Solar Eclipse (6m 23s) · Peak King Tide 1.61
+ x
+DESCRIPTION:Holocene Earth: New\, Pentena 11\, 11727. Roman Empire: Aug 2\,
+  2027. Solar longitude 129.96 deg (1.0149 AU). Tidal ratio 1.61x. Geo coup
+ ling index 48%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-08-09@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Pentena 18\, 11727. Roman Empire: Aug 9
+ \, 2027. Solar longitude 136.66 deg (1.0139 AU). Tidal ratio 0.53x. Geo co
+ upling index 52%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-08-17@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:● Full Moon · Penumbral Lunar Eclipse
+DESCRIPTION:Holocene Earth: Full\, Pentena 26\, 11727. Roman Empire: Aug 17
+ \, 2027. Solar longitude 144.34 deg (1.0125 AU). Tidal ratio 1.30x. Geo co
+ upling index 79%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-08-25@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Hexena 3\, 11727. Roman Empire: Aug 25\,
+  2027. Solar longitude 152.05 deg (1.0109 AU). Tidal ratio 0.68x. Geo coup
+ ling index 80%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-08-31@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:○ New Moon · Peak King Tide 1.60x
+DESCRIPTION:Holocene Earth: New\, Hexena 9\, 11727. Roman Empire: Aug 31\, 
+ 2027. Solar longitude 157.84 deg (1.0095 AU). Tidal ratio 1.60x. Geo coupl
+ ing index 69%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-09-07@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Hexena 16\, 11727. Roman Empire: Sep 7\
+ , 2027. Solar longitude 164.62 deg (1.0078 AU). Tidal ratio 0.48x. Geo cou
+ pling index 78%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-09-15@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Hexena 24\, 11727. Roman Empire: Sep 15\
+ , 2027. Solar longitude 172.4 deg (1.0057 AU). Tidal ratio 1.33x. Geo coup
+ ling index 99%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-09-23@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:◑ Last Moon · Southward Equinox (180 deg) · Peak Geo
+DESCRIPTION:Holocene Earth: Last\, Heptena 1\, 11727. Roman Empire: Sep 23\
+ , 2027. Solar longitude 180.21 deg (1.0035 AU). Tidal ratio 0.69x. Geo cou
+ pling index 87%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-09-29@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Peak King Tide 1.56x
+DESCRIPTION:Holocene Earth: Still 6\, Heptena 7\, 11727. Roman Empire: Sep 
+ 29\, 2027. Solar longitude 186.09 deg (1.0018 AU). Tidal ratio 1.56x. Geo 
+ coupling index 75%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-09-30@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Heptena 8\, 11727. Roman Empire: Sep 30\,
+  2027. Solar longitude 187.07 deg (1.0015 AU). Tidal ratio 1.54x. Geo coup
+ ling index 74%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-10-07@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Heptena 15\, 11727. Roman Empire: Oct 7
+ \, 2027. Solar longitude 193.96 deg (0.9995 AU). Tidal ratio 0.40x. Geo co
+ upling index 86%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-10-15@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Heptena 23\, 11727. Roman Empire: Oct 15
+ \, 2027. Solar longitude 201.87 deg (0.9972 AU). Tidal ratio 1.42x. Geo co
+ upling index 91%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-10-22@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Heptena 30\, 11727. Roman Empire: Oct 22
+ \, 2027. Solar longitude 208.82 deg (0.9953 AU). Tidal ratio 0.71x. Geo co
+ upling index 69%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-10-29@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Octena 7\, 11727. Roman Empire: Oct 29\, 
+ 2027. Solar longitude 215.8 deg (0.9934 AU). Tidal ratio 1.50x. Geo coupli
+ ng index 58%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-11-06@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Octena 15\, 11727. Roman Empire: Nov 6\
+ , 2027. Solar longitude 223.81 deg (0.9913 AU). Tidal ratio 0.37x. Geo cou
+ pling index 70%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-11-14@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Octena 23\, 11727. Roman Empire: Nov 14\
+ , 2027. Solar longitude 231.84 deg (0.9894 AU). Tidal ratio 1.52x. Geo cou
+ pling index 60%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-11-21@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Octena 30\, 11727. Roman Empire: Nov 21\
+ , 2027. Solar longitude 238.9 deg (0.9879 AU). Tidal ratio 0.70x. Geo coup
+ ling index 36%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-11-28@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Ennena 7\, 11727. Roman Empire: Nov 28\, 
+ 2027. Solar longitude 245.98 deg (0.9866 AU). Tidal ratio 1.42x. Geo coupl
+ ing index 36%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-12-06@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Ennena 15\, 11727. Roman Empire: Dec 6\
+ , 2027. Solar longitude 254.09 deg (0.9854 AU). Tidal ratio 0.40x. Geo cou
+ pling index 49%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-12-13@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Ennena 22\, 11727. Roman Empire: Dec 13\
+ , 2027. Solar longitude 261.2 deg (0.9845 AU). Tidal ratio 1.58x. Geo coup
+ ling index 36%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-12-14@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Peak King Tide 1.59x
+DESCRIPTION:Holocene Earth: Wane 1\, Ennena 23\, 11727. Roman Empire: Dec 1
+ 4\, 2027. Solar longitude 262.22 deg (0.9844 AU). Tidal ratio 1.59x. Geo c
+ oupling index 32%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-12-20@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Ennena 29\, 11727. Roman Empire: Dec 20\
+ , 2027. Solar longitude 268.32 deg (0.9838 AU). Tidal ratio 0.65x. Geo cou
+ pling index 20%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-12-22@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:South Solstice (270 deg) · Sgr A* Axis
+DESCRIPTION:Holocene Earth: Still 2\, Decena 1\, 11727. Roman Empire: Dec 2
+ 2\, 2027. Solar longitude 270.36 deg (0.9837 AU). Tidal ratio 0.86x. Geo c
+ oupling index 21%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2027-12-27@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Decena 6\, 11727. Roman Empire: Dec 27\, 
+ 2027. Solar longitude 275.45 deg (0.9834 AU). Tidal ratio 1.38x. Geo coupl
+ ing index 32%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-01-05@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Decena 15\, 11727. Roman Empire: Jan 5\
+ , 2028. Solar longitude 284.62 deg (0.9833 AU). Tidal ratio 0.47x. Geo cou
+ pling index 47%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-01-12@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:● Full Moon · Peak King Tide 1.64x
+DESCRIPTION:Holocene Earth: Full\, Decena 22\, 11727. Roman Empire: Jan 12\
+ , 2028. Solar longitude 291.76 deg (0.9835 AU). Tidal ratio 1.64x. Geo cou
+ pling index 34%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-01-18@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Decena 28\, 11727. Roman Empire: Jan 18\
+ , 2028. Solar longitude 297.87 deg (0.9838 AU). Tidal ratio 0.62x. Geo cou
+ pling index 33%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-01-26@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Hendena 7\, 11727. Roman Empire: Jan 26\,
+  2028. Solar longitude 306.01 deg (0.9845 AU). Tidal ratio 1.33x. Geo coup
+ ling index 58%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-02-03@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Hendena 15\, 11727. Roman Empire: Feb 3
+ \, 2028. Solar longitude 314.13 deg (0.9856 AU). Tidal ratio 0.52x. Geo co
+ upling index 68%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-02-10@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280210
+DTEND;VALUE=DATE:20280211
+SUMMARY:● Full Moon · Peak King Tide 1.65x
+DESCRIPTION:Holocene Earth: Full\, Hendena 22\, 11727. Roman Empire: Feb 10
+ \, 2028. Solar longitude 321.23 deg (0.9867 AU). Tidal ratio 1.65x. Geo co
+ upling index 56%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-02-17@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280217
+DTEND;VALUE=DATE:20280218
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Hendena 29\, 11727. Roman Empire: Feb 17
+ \, 2028. Solar longitude 328.3 deg (0.988 AU). Tidal ratio 0.53x. Geo coup
+ ling index 65%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-02-25@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280225
+DTEND;VALUE=DATE:20280226
+SUMMARY:○ New Moon
+DESCRIPTION:Holocene Earth: New\, Dodena 7\, 11727. Roman Empire: Feb 25\, 
+ 2028. Solar longitude 336.37 deg (0.9898 AU). Tidal ratio 1.32x. Geo coupl
+ ing index 90%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-03-04@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280304
+DTEND;VALUE=DATE:20280305
+SUMMARY:◐ First Moon
+DESCRIPTION:Holocene Earth: First\, Dodena 15\, 11727. Roman Empire: Mar 4\
+ , 2028. Solar longitude 344.4 deg (0.9917 AU). Tidal ratio 0.61x. Geo coup
+ ling index 85%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-03-10@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:Peak King Tide 1.62x
+DESCRIPTION:Holocene Earth: Glow 6\, Dodena 21\, 11727. Roman Empire: Mar 1
+ 0\, 2028. Solar longitude 350.4 deg (0.9933 AU). Tidal ratio 1.62x. Geo co
+ upling index 74%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-03-11@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+SUMMARY:● Full Moon
+DESCRIPTION:Holocene Earth: Full\, Dodena 22\, 11727. Roman Empire: Mar 11\
+ , 2028. Solar longitude 351.4 deg (0.9935 AU). Tidal ratio 1.61x. Geo coup
+ ling index 74%. Within 5-night Moonlight wave.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hec-force-2028-03-17@holocene-earth.coloradocompute.org
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+SUMMARY:◑ Last Moon
+DESCRIPTION:Holocene Earth: Last\, Dodena 28\, 11727. Roman Empire: Mar 17\
+ , 2028. Solar longitude 357.38 deg (0.9952 AU). Tidal ratio 0.50x. Geo cou
+ pling index 84%.
+CATEGORIES:HEC,ASTRONOMY,FORCES
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

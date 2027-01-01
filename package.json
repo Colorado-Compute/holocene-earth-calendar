@@ -1,0 +1,50 @@
+{
+  "name": "holocene-earth-calendar",
+  "version": "2.0.0",
+  "description": "Holocene Earth Calendar (HEC v2): Pure Kepler Wave solar calendar, global UTC 0 deg anchor, Meeus Ch. 49 lunar days, and verified physical layers.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "./src/holocene-earth.mjs",
+  "module": "./src/holocene-earth.mjs",
+  "types": "./src/holocene-earth.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/holocene-earth.d.ts",
+      "import": "./src/holocene-earth.mjs",
+      "default": "./src/holocene-earth.mjs"
+    }
+  },
+  "files": [
+    "src/",
+    "LICENSE",
+    "LICENSES/",
+    "README.md"
+  ],
+  "scripts": {
+    "build:feeds": "node tools/generate-ics.mjs",
+    "test": "node --test test/*.test.mjs",
+    "lint:dashes": "node tools/check-dashes.mjs",
+    "check:site": "node --check site/app.mjs && node --check site/holocene-earth.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "calendar",
+    "holocene",
+    "astronomy",
+    "kepler",
+    "lunar-calendar",
+    "equinox",
+    "ics",
+    "open-standards"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Colorado-Compute/holocene-earth-calendar.git"
+  },
+  "homepage": "https://colorado-compute.github.io/holocene-earth-calendar/",
+  "bugs": {
+    "url": "https://github.com/Colorado-Compute/holocene-earth-calendar/issues"
+  }
+}

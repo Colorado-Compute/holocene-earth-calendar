@@ -1,0 +1,4 @@
+title = "Holocene Earth Calendar gitleaks config"
+
+[extend]
+useDefault = true

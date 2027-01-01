@@ -1,0 +1,33 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: ci
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+      - name: Check JS syntax
+        run: npm run check:site
+      - name: Run unit and vector tests
+        run: npm test
+      - name: Check zero literal em/en dashes
+        run: npm run lint:dashes
+      - name: Verify generated feeds are deterministic and up to date
+        run: |
+          npm run build:feeds
+          git diff --exit-code site/
