@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <title>Holocene Earth Calendar (HEC v2)</title>
+  <meta name="description" content="Pure Kepler Wave solar calendar, global UTC 0 deg anchor, Meeus Ch. 49 lunar days, and verified NASA/USNO physical layers. Zero dependencies, zero CDNs.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <div class="brand-row">
+          <span class="prism-mark" aria-hidden="true"></span>
+          <span class="eyebrow">Colorado Compute Open Standard · HEC v2</span>
+        </div>
+        <h1>Holocene Earth Calendar</h1>
+        <p class="subtitle">Pure Kepler Wave solar arcs, global <strong>UTC 0°</strong> anchor, live Meeus Ch. 49 lunar days, and zero 7-day weeks. Dual-licensed Apache-2.0 (code) and CC0-1.0 (spec).</p>
+      </div>
+      <div class="today-card" id="today-card" aria-live="polite">
+        <div class="today-label">Today (device local midnight)</div>
+        <div class="today-main" id="today-primary">Loading...</div>
+        <div class="today-sub" id="today-secondary"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-stack">
+    <section class="panel" id="matrix-panel" aria-labelledby="matrix-title">
+      <div class="toolbar">
+        <div>
+          <h2 id="matrix-title">Holocene Earth 11,726 (Pure Kepler Wave)</h2>
+          <p class="panel-sub" id="matrix-subtitle">Boulder (40.0 deg N, 105.3 deg W)</p>
+        </div>
+        <div class="control-groups">
+          <div class="segmented" role="group" aria-label="Calendar system">
+            <button type="button" class="seg-btn active" id="mode-hec" aria-pressed="true">Holocene Earth</button>
+            <button type="button" class="seg-btn" id="mode-rec" aria-pressed="false">Roman Empire 2027</button>
+          </div>
+          <div class="segmented" role="group" aria-label="Reference location">
+            <button type="button" class="seg-btn active" id="loc-boulder" aria-pressed="true">Boulder</button>
+            <button type="button" class="seg-btn" id="loc-null" aria-pressed="false">Null Island</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="layer-bar" role="group" aria-label="Physical data layers">
+        <span class="layer-caption">Layers:</span>
+        <button type="button" class="layer-btn active" data-layer="moons" aria-pressed="true">Moons</button>
+        <button type="button" class="layer-btn active" data-layer="forces" aria-pressed="true">Forces</button>
+        <button type="button" class="layer-btn active" data-layer="moonlight" aria-pressed="true">Moonlight</button>
+        <button type="button" class="layer-btn active" data-layer="geo" aria-pressed="true">Geo</button>
+        <span class="stats-inline" id="matrix-stats"></span>
+      </div>
+
+      <div class="matrix-scroll">
+        <div class="matrix-grid" id="matrix-grid" role="region" aria-label="Interactive annual calendar matrix"></div>
+      </div>
+
+      <div class="legend" aria-label="Matrix legend">
+        <span class="legend-item"><span class="sw sw-today"></span>Today</span>
+        <span class="legend-item"><span class="sw sw-moonlight"></span>5-night Moonlight wave</span>
+        <span class="legend-item"><span class="sw sw-force"></span>Eclipse / Apsis / King Tide</span>
+        <span class="legend-item"><span class="sw sw-geo"></span>Geo equinox peak bar</span>
+        <span class="legend-item">○ New · ◐ First · ● Full · ◑ Last</span>
+      </div>
+
+      <div class="inspector" id="day-inspector" aria-live="polite">
+        <div class="inspector-head">
+          <strong id="insp-title">Select any day cell to inspect physical layers</strong>
+          <span class="insp-badge" id="insp-badge"></span>
+        </div>
+        <div class="inspector-grid" id="insp-metrics"></div>
+        <p class="insp-note" id="insp-note"></p>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="panel" aria-labelledby="converter-title">
+        <h2 id="converter-title">Bidirectional Date Converter</h2>
+        <p class="panel-sub">Convert instantaneously between Gregorian ISO 8601 (UTC civil date) and Holocene Earth Calendar v2.</p>
+
+        <div class="conv-block">
+          <h3>Gregorian ISO to Holocene Earth</h3>
+          <div class="conv-row">
+            <label for="conv-iso-in">ISO date</label>
+            <input type="date" id="conv-iso-in" value="2027-01-01">
+          </div>
+          <div class="conv-output" id="conv-iso-out" aria-live="polite"></div>
+        </div>
+
+        <div class="conv-block">
+          <h3>Holocene Earth to Gregorian ISO</h3>
+          <div class="conv-grid-3">
+            <label>
+              <span>Year</span>
+              <input type="number" id="conv-hec-year" min="9800" max="19698" step="1" value="11726">
+            </label>
+            <label>
+              <span>Month</span>
+              <select id="conv-hec-month"></select>
+            </label>
+            <label>
+              <span>Day</span>
+              <input type="number" id="conv-hec-day" min="1" max="32" step="1" value="12">
+            </label>
+          </div>
+          <div class="conv-output" id="conv-hec-out" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="panel" aria-labelledby="feeds-title">
+        <h2 id="feeds-title">Calendar Feeds &amp; Developer Links</h2>
+        <p class="panel-sub">Subscribe directly in Apple Calendar, Google Calendar, Thunderbird, or any RFC 5545 client. Covers <code>2026-03-20</code> to <code>2028-03-19</code> (<code>731</code> days, including leap year <code>11,727</code>).</p>
+        <div class="feed-list">
+          <div class="feed-card">
+            <div>
+              <strong>Holocene Earth Dates Feed</strong>
+              <p>All-day HEC v2 dates with lunar day labels and cardinal markers.</p>
+            </div>
+            <a class="btn-link" href="./feeds/holocene-earth-dates.ics" download>Download .ics</a>
+          </div>
+          <div class="feed-card">
+            <div>
+              <strong>Physical Forces Feed</strong>
+              <p>NASA GSFC eclipses, USNO apsides, exact quarter Moons, and Peak King Tides.</p>
+            </div>
+            <a class="btn-link" href="./feeds/holocene-physical-forces.ics" download>Download .ics</a>
+          </div>
+        </div>
+        <div class="quick-links">
+          <a href="https://github.com/Colorado-Compute/holocene-earth-calendar">GitHub Repository</a>
+          <a href="https://github.com/Colorado-Compute/holocene-earth-calendar/blob/main/docs/SPECIFICATION.md">Specification (CC0-1.0)</a>
+          <a href="https://github.com/Colorado-Compute/holocene-earth-calendar/blob/main/docs/PHYSICS.md">Physics &amp; Ephemeris</a>
+          <a href="https://github.com/Colorado-Compute/holocene-earth-calendar/blob/main/docs/INTEGRATION.md">Integration Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="months-title">
+      <h2 id="months-title">Pure Kepler Wave: 12 Months of 30° Solar Arcs</h2>
+      <p class="panel-sub">Fixed syllable-smoothed Greek names (<em>number + men</em>), hemisphere-neutral quarters, <code>84.3%</code> (<code>337/400</code>) exact cardinal hits across <code>2026 to 2125</code> UTC.</p>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Month</th>
+              <th>Quarter</th>
+              <th>Solar Arc</th>
+              <th>Length</th>
+              <th>Mean True Arc</th>
+              <th>Orbital Note</th>
+            </tr>
+          </thead>
+          <tbody id="months-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Holocene Earth Calendar (HEC v2) by Colorado Compute. Code: Apache-2.0. Spec: CC0-1.0.</p>
+      <p>Zero runtime dependencies · Zero external CDNs · Reference buoy: Null Island (NOAA Station 13010 Soul).</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
